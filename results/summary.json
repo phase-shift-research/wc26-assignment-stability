@@ -1,0 +1,85 @@
+{
+  "n_patterns": 495,
+  "n_edges": 7920,
+  "total_legal_assignments": 13939,
+  "enum_impl_a_b_mismatches": 0,
+  "local_best_worst_distance_hist": {
+    "3": 407,
+    "2": 88
+  },
+  "lower_bound_k3": {
+    "ac_sim_feasible": false,
+    "ac_sim_rounds": [
+      {
+        "removed": 4505,
+        "empty_patterns": 0,
+        "remaining_assigns": 9434
+      },
+      {
+        "removed": 4342,
+        "empty_patterns": 69,
+        "remaining_assigns": 5092
+      }
+    ],
+    "ac_seq_feasible": false,
+    "ac_seq_first_empty": "ABCDEGJK"
+  },
+  "lower_bound_k4": {
+    "ac_sim_feasible": true,
+    "ac_sim_rounds": [
+      {
+        "removed": 28,
+        "empty_patterns": 0,
+        "remaining_assigns": 13911
+      },
+      {
+        "removed": 68,
+        "empty_patterns": 0,
+        "remaining_assigns": 13843
+      },
+      {
+        "removed": 12,
+        "empty_patterns": 0,
+        "remaining_assigns": 13831
+      },
+      {
+        "removed": 0,
+        "empty_patterns": 0,
+        "remaining_assigns": 13831
+      }
+    ],
+    "ac_seq_feasible": true,
+    "ac_seq_first_empty": null
+  },
+  "construction_k5": {
+    "method": "min_conflicts_r0_s5134",
+    "verified": true,
+    "max_edge_distance": 5,
+    "msg": "VALID_7920_edges"
+  },
+  "construction_k4_attempt": {
+    "method": "incomplete_min_viol_265",
+    "verified": false,
+    "max_edge_distance": 8,
+    "msg": "distance_exceeded_265_edges"
+  },
+  "best_verified_upper_bound": 5,
+  "best_table_path": "results/table_k5.json",
+  "negative_controls": {
+    "missing_pattern": {
+      "accepted": false,
+      "max_d": -1,
+      "reason": "pattern_set_mismatch"
+    },
+    "forbidden_pair": {
+      "accepted": false,
+      "max_d": -1,
+      "reason": "forbidden_pair_1A_G"
+    },
+    "stricter_bound_rejected": {
+      "accepted": false,
+      "max_d": 5,
+      "reason": "distance_exceeded_1395_edges"
+    }
+  }
+}

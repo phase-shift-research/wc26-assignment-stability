@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Code under code/ is licensed under MIT (LICENSE); text, tables, and JSON results are licensed under CC BY 4.0 (LICENSE-DATA.txt)."
+title: "Adjacency Stability Bounds for Pre-fixed FIFA World Cup 2026 Article 12.6 Assignments"
+authors:
+  - family-names: "Sato"
+    given-names: "Kenji"
+    affiliation: "phase-shift-research (independent)"
+date-released: "2026-12-31"
+license:
+  - "MIT"
+  - "CC-BY-4.0"
+repository-code: "https://github.com/phase-shift-research/wc26-assignment-stability"
